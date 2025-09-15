@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="e5J-ZQ-ZR7">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="BGW-RK-aj7">
+            <objects>
+                <navigationController storyboardIdentifier="LoginWorkflow" id="e5J-ZQ-ZR7" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" translucent="NO" id="KgP-1h-slK">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="barTintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <textAttributes key="titleTextAttributes">
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </textAttributes>
+                    </navigationBar>
+                    <connections>
+                        <segue destination="Uf6-0i-f2h" kind="relationship" relationship="rootViewController" id="yI6-81-5NK"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IMR-Kq-A6q" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1195" y="-49"/>
+        </scene>
+        <!--Login-->
+        <scene sceneID="Ofg-2z-FSh">
+            <objects>
+                <viewController storyboardIdentifier="LoginViewController" id="Uf6-0i-f2h" customClass="LoginViewController" customModule="Tiffin_Delivery_And_Managment" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Z4u-u1-cF9">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="749"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Email" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Clg-mV-dm9">
+                                <rect key="frame" x="16" y="29" width="361" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="enter email address" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="G5z-zd-PtK">
+                                <rect key="frame" x="16" y="58" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Password" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="I3B-GH-YpL">
+                                <rect key="frame" x="16" y="106" width="361" height="21"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="enter email password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="2p0-4J-TSb">
+                                <rect key="frame" x="16" y="135" width="361" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" secureTextEntry="YES"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="TxY-HE-vs1">
+                                <rect key="frame" x="16" y="199" width="66" height="35"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="66" id="Tym-q7-OD8"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Login"/>
+                                <connections>
+                                    <action selector="loginButtonTapped:" destination="Uf6-0i-f2h" eventType="touchUpInside" id="bQs-e3-lwx"/>
+                                    <action selector="onLogin:" destination="Uf6-0i-f2h" eventType="touchUpInside" id="M2x-9Y-ncc"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="G57-Yf-ux5"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="G57-Yf-ux5" firstAttribute="trailing" secondItem="G5z-zd-PtK" secondAttribute="trailing" constant="16" id="0aE-Bu-Fc6"/>
+                            <constraint firstItem="I3B-GH-YpL" firstAttribute="leading" secondItem="G57-Yf-ux5" secondAttribute="leading" constant="16" id="4g7-XZ-kb9"/>
+                            <constraint firstItem="2p0-4J-TSb" firstAttribute="leading" secondItem="G57-Yf-ux5" secondAttribute="leading" constant="16" id="Pvg-GQ-9VA"/>
+                            <constraint firstItem="I3B-GH-YpL" firstAttribute="top" secondItem="G5z-zd-PtK" secondAttribute="bottom" constant="14" id="U27-8J-wGz"/>
+                            <constraint firstItem="G57-Yf-ux5" firstAttribute="trailing" secondItem="Clg-mV-dm9" secondAttribute="trailing" constant="16" id="YHS-vP-IjJ"/>
+                            <constraint firstItem="2p0-4J-TSb" firstAttribute="top" secondItem="I3B-GH-YpL" secondAttribute="bottom" constant="8" symbolic="YES" id="ZDp-V5-srV"/>
+                            <constraint firstItem="TxY-HE-vs1" firstAttribute="top" secondItem="2p0-4J-TSb" secondAttribute="bottom" constant="30" id="j5L-aK-LmI"/>
+                            <constraint firstItem="G57-Yf-ux5" firstAttribute="trailing" secondItem="I3B-GH-YpL" secondAttribute="trailing" constant="16" id="lzN-Ta-XZ5"/>
+                            <constraint firstItem="G5z-zd-PtK" firstAttribute="top" secondItem="Clg-mV-dm9" secondAttribute="bottom" constant="8" symbolic="YES" id="mhT-Mq-xp9"/>
+                            <constraint firstItem="G57-Yf-ux5" firstAttribute="trailing" secondItem="2p0-4J-TSb" secondAttribute="trailing" constant="16" id="muK-RO-LYp"/>
+                            <constraint firstItem="Clg-mV-dm9" firstAttribute="top" secondItem="G57-Yf-ux5" secondAttribute="top" constant="29" id="nuX-Or-6Dn"/>
+                            <constraint firstItem="TxY-HE-vs1" firstAttribute="leading" secondItem="G57-Yf-ux5" secondAttribute="leading" constant="16" id="rDz-Sr-Tny"/>
+                            <constraint firstItem="Clg-mV-dm9" firstAttribute="leading" secondItem="G57-Yf-ux5" secondAttribute="leading" constant="16" id="sAE-S2-VmR"/>
+                            <constraint firstItem="G5z-zd-PtK" firstAttribute="leading" secondItem="G57-Yf-ux5" secondAttribute="leading" constant="16" id="ygq-he-Nsy"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Login" id="ffw-5x-UBD"/>
+                    <connections>
+                        <outlet property="editEmail" destination="G5z-zd-PtK" id="7Bg-3j-2oD"/>
+                        <outlet property="editPassword" destination="2p0-4J-TSb" id="6C6-TU-hUr"/>
+                        <outlet property="emailTextField" destination="G5z-zd-PtK" id="7nb-mA-nc8"/>
+                        <outlet property="passwordTextField" destination="2p0-4J-TSb" id="sKf-TS-Rbl"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="o2U-QX-gme" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-382.44274809160305" y="-49.295774647887328"/>
+        </scene>
+        <!--Home-->
+        <scene sceneID="Ikn-2c-U8I">
+            <objects>
+                <viewController storyboardIdentifier="OrderListViewController" id="Fub-FZ-9sU" customClass="OrderListViewController" customModule="Tiffin_Delivery_And_Managment" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="06A-5o-x74">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="769"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="insetGrouped" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="18" estimatedSectionHeaderHeight="-1" sectionFooterHeight="18" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="wuc-IV-1LD">
+                                <rect key="frame" x="0.0" y="59" width="393" height="710"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="z3t-cP-gqC"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="wuc-IV-1LD" secondAttribute="trailing" id="f1r-jc-Ibl"/>
+                            <constraint firstItem="wuc-IV-1LD" firstAttribute="leading" secondItem="z3t-cP-gqC" secondAttribute="leading" id="gBl-NY-0zu"/>
+                            <constraint firstItem="wuc-IV-1LD" firstAttribute="top" secondItem="z3t-cP-gqC" secondAttribute="top" id="mBr-S9-D3p"/>
+                            <constraint firstItem="z3t-cP-gqC" firstAttribute="bottom" secondItem="wuc-IV-1LD" secondAttribute="bottom" id="p2Y-RN-qgI"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Home" image="home" id="RnM-OE-Wth"/>
+                    <connections>
+                        <outlet property="tableView" destination="wuc-IV-1LD" id="4P6-O6-7n4"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="uR9-Ku-p3U" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="33" y="735"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="cwt-az-H7o">
+            <objects>
+                <tabBarController storyboardIdentifier="HomeWorkflow" id="2LN-6w-Fjh" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" translucent="NO" id="pOZ-tA-Qhu">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" systemColor="systemGray4Color"/>
+                        <color key="barTintColor" name="AccentColor"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="Fub-FZ-9sU" kind="relationship" relationship="viewControllers" id="i4u-de-7ru"/>
+                        <segue destination="Ans-pr-scJ" kind="relationship" relationship="viewControllers" id="c5t-Ge-bTt"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Keu-ca-46z" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="584" y="-49"/>
+        </scene>
+        <!--Settings-->
+        <scene sceneID="JIR-Sx-B5f">
+            <objects>
+                <viewController storyboardIdentifier="SettingsViewController" id="Ans-pr-scJ" customClass="SettingsViewController" customModule="Tiffin_Delivery_And_Managment" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="uss-88-Wih">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="769"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="02R-yi-qfT">
+                                <rect key="frame" x="157" y="95" width="78" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Logout"/>
+                                <connections>
+                                    <action selector="onLogout:" destination="Ans-pr-scJ" eventType="touchUpInside" id="Qn0-ap-6g9"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Zwp-Gr-OF2">
+                                <rect key="frame" x="22" y="170" width="345" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="aRN-WP-HW6"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Settings" image="settings" id="5PZ-Uk-BSu"/>
+                    <connections>
+                        <outlet property="labelUername" destination="Zwp-Gr-OF2" id="YHo-rK-xwJ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Jym-0X-TZb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1135" y="735"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="home" width="21.333333969116211" height="21.333333969116211"/>
+        <image name="settings" width="21.333333969116211" height="21.333333969116211"/>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.46000000000000002" blue="0.89000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray4Color">
+            <color red="0.81960784313725488" green="0.81960784313725488" blue="0.83921568627450982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

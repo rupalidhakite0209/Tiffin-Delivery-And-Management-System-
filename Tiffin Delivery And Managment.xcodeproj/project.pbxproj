@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C5ED5FA0EBAF730FFA047AB /* Pods_Tiffin_Delivery_And_Managment.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B0DAC2B185B46E51979F4119 /* Pods_Tiffin_Delivery_And_Managment.framework */; };
+		6E904ADA2C6B4478005E7BB5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AD92C6B4478005E7BB5 /* AppDelegate.swift */; };
+		6E904AE12C6B4478005E7BB5 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 6E904AE02C6B4478005E7BB5 /* Base */; };
+		6E904AE42C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AE22C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodeld */; };
+		6E904AE62C6B4479005E7BB5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6E904AE52C6B4479005E7BB5 /* Assets.xcassets */; };
+		6E904AE92C6B4479005E7BB5 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 6E904AE82C6B4479005E7BB5 /* Base */; };
+		6E904AF42C738639005E7BB5 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AF32C738639005E7BB5 /* User.swift */; };
+		6E904AF62C738648005E7BB5 /* DaywiseOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AF52C738648005E7BB5 /* DaywiseOrder.swift */; };
+		6E904AF82C738658005E7BB5 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AF72C738658005E7BB5 /* APIService.swift */; };
+		6E904AFA2C738669005E7BB5 /* OrderListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AF92C738669005E7BB5 /* OrderListViewController.swift */; };
+		6E904AFC2C73867E005E7BB5 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AFB2C73867E005E7BB5 /* LoginViewController.swift */; };
+		6E904B002C73899D005E7BB5 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904AFF2C73899D005E7BB5 /* SettingsViewController.swift */; };
+		6E904B022C738C86005E7BB5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904B012C738C86005E7BB5 /* SceneDelegate.swift */; };
+		6E904B042C738F50005E7BB5 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E904B032C738F50005E7BB5 /* BaseViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1C02E694576356C838C52D32 /* Pods-Tiffin Delivery And Managment.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tiffin Delivery And Managment.release.xcconfig"; path = "Target Support Files/Pods-Tiffin Delivery And Managment/Pods-Tiffin Delivery And Managment.release.xcconfig"; sourceTree = "<group>"; };
+		251C7B2DA435F38DEAE866C6 /* Pods-Tiffin Delivery And Managment.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tiffin Delivery And Managment.debug.xcconfig"; path = "Target Support Files/Pods-Tiffin Delivery And Managment/Pods-Tiffin Delivery And Managment.debug.xcconfig"; sourceTree = "<group>"; };
+		6E904AD62C6B4478005E7BB5 /* Tiffin Delivery And Managment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tiffin Delivery And Managment.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E904AD92C6B4478005E7BB5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6E904AE02C6B4478005E7BB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		6E904AE32C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Tiffin_Delivery_And_Managment.xcdatamodel; sourceTree = "<group>"; };
+		6E904AE52C6B4479005E7BB5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6E904AE82C6B4479005E7BB5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		6E904AEA2C6B4479005E7BB5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6E904AF32C738639005E7BB5 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		6E904AF52C738648005E7BB5 /* DaywiseOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DaywiseOrder.swift; sourceTree = "<group>"; };
+		6E904AF72C738658005E7BB5 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		6E904AF92C738669005E7BB5 /* OrderListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderListViewController.swift; sourceTree = "<group>"; };
+		6E904AFB2C73867E005E7BB5 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		6E904AFF2C73899D005E7BB5 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		6E904B012C738C86005E7BB5 /* SceneDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		6E904B032C738F50005E7BB5 /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		B0DAC2B185B46E51979F4119 /* Pods_Tiffin_Delivery_And_Managment.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Tiffin_Delivery_And_Managment.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E904AD32C6B4478005E7BB5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C5ED5FA0EBAF730FFA047AB /* Pods_Tiffin_Delivery_And_Managment.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6E904ACD2C6B4478005E7BB5 = {
+			isa = PBXGroup;
+			children = (
+				6E904AD82C6B4478005E7BB5 /* Tiffin Delivery And Managment */,
+				6E904AD72C6B4478005E7BB5 /* Products */,
+				9D3FA12BACC7024020238856 /* Pods */,
+				82FEB0320DC7637A3EFA53C6 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		6E904AD72C6B4478005E7BB5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E904AD62C6B4478005E7BB5 /* Tiffin Delivery And Managment.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6E904AD82C6B4478005E7BB5 /* Tiffin Delivery And Managment */ = {
+			isa = PBXGroup;
+			children = (
+				6E904AF12C7385FF005E7BB5 /* Models */,
+				6E904AF22C7385FF005E7BB5 /* ViewControllers */,
+				6E904AF02C7385E6005E7BB5 /* Services */,
+				6E904AD92C6B4478005E7BB5 /* AppDelegate.swift */,
+				6E904B012C738C86005E7BB5 /* SceneDelegate.swift */,
+				6E904ADF2C6B4478005E7BB5 /* Main.storyboard */,
+				6E904AE52C6B4479005E7BB5 /* Assets.xcassets */,
+				6E904AE72C6B4479005E7BB5 /* LaunchScreen.storyboard */,
+				6E904AEA2C6B4479005E7BB5 /* Info.plist */,
+				6E904AE22C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodeld */,
+			);
+			path = "Tiffin Delivery And Managment";
+			sourceTree = "<group>";
+		};
+		6E904AF02C7385E6005E7BB5 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6E904AF72C738658005E7BB5 /* APIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		6E904AF12C7385FF005E7BB5 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6E904AF32C738639005E7BB5 /* User.swift */,
+				6E904AF52C738648005E7BB5 /* DaywiseOrder.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6E904AF22C7385FF005E7BB5 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				6E904AF92C738669005E7BB5 /* OrderListViewController.swift */,
+				6E904AFB2C73867E005E7BB5 /* LoginViewController.swift */,
+				6E904AFF2C73899D005E7BB5 /* SettingsViewController.swift */,
+				6E904B032C738F50005E7BB5 /* BaseViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		82FEB0320DC7637A3EFA53C6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B0DAC2B185B46E51979F4119 /* Pods_Tiffin_Delivery_And_Managment.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9D3FA12BACC7024020238856 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				251C7B2DA435F38DEAE866C6 /* Pods-Tiffin Delivery And Managment.debug.xcconfig */,
+				1C02E694576356C838C52D32 /* Pods-Tiffin Delivery And Managment.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E904AD52C6B4478005E7BB5 /* Tiffin Delivery And Managment */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6E904AED2C6B4479005E7BB5 /* Build configuration list for PBXNativeTarget "Tiffin Delivery And Managment" */;
+			buildPhases = (
+				6EA98DE5E70A5F7F9590F9DC /* [CP] Check Pods Manifest.lock */,
+				6E904AD22C6B4478005E7BB5 /* Sources */,
+				6E904AD32C6B4478005E7BB5 /* Frameworks */,
+				6E904AD42C6B4478005E7BB5 /* Resources */,
+				C503F2033A4383BBDD833EA6 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Tiffin Delivery And Managment";
+			productName = "Tiffin Delivery And Managment";
+			productReference = 6E904AD62C6B4478005E7BB5 /* Tiffin Delivery And Managment.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6E904ACE2C6B4478005E7BB5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					6E904AD52C6B4478005E7BB5 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 6E904AD12C6B4478005E7BB5 /* Build configuration list for PBXProject "Tiffin Delivery And Managment" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6E904ACD2C6B4478005E7BB5;
+			productRefGroup = 6E904AD72C6B4478005E7BB5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6E904AD52C6B4478005E7BB5 /* Tiffin Delivery And Managment */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E904AD42C6B4478005E7BB5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E904AE62C6B4479005E7BB5 /* Assets.xcassets in Resources */,
+				6E904AE92C6B4479005E7BB5 /* Base in Resources */,
+				6E904AE12C6B4478005E7BB5 /* Base in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		6EA98DE5E70A5F7F9590F9DC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Tiffin Delivery And Managment-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C503F2033A4383BBDD833EA6 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Tiffin Delivery And Managment/Pods-Tiffin Delivery And Managment-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Tiffin Delivery And Managment/Pods-Tiffin Delivery And Managment-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Tiffin Delivery And Managment/Pods-Tiffin Delivery And Managment-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E904AD22C6B4478005E7BB5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E904AFC2C73867E005E7BB5 /* LoginViewController.swift in Sources */,
+				6E904AF82C738658005E7BB5 /* APIService.swift in Sources */,
+				6E904B022C738C86005E7BB5 /* SceneDelegate.swift in Sources */,
+				6E904B002C73899D005E7BB5 /* SettingsViewController.swift in Sources */,
+				6E904ADA2C6B4478005E7BB5 /* AppDelegate.swift in Sources */,
+				6E904B042C738F50005E7BB5 /* BaseViewController.swift in Sources */,
+				6E904AE42C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodeld in Sources */,
+				6E904AF42C738639005E7BB5 /* User.swift in Sources */,
+				6E904AF62C738648005E7BB5 /* DaywiseOrder.swift in Sources */,
+				6E904AFA2C738669005E7BB5 /* OrderListViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		6E904ADF2C6B4478005E7BB5 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6E904AE02C6B4478005E7BB5 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		6E904AE72C6B4479005E7BB5 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6E904AE82C6B4479005E7BB5 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6E904AEB2C6B4479005E7BB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6E904AEC2C6B4479005E7BB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6E904AEE2C6B4479005E7BB5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 251C7B2DA435F38DEAE866C6 /* Pods-Tiffin Delivery And Managment.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tiffin Delivery And Managment/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sunbeam.Tiffin-Delivery-And-Managment";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E904AEF2C6B4479005E7BB5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1C02E694576356C838C52D32 /* Pods-Tiffin Delivery And Managment.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Tiffin Delivery And Managment/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sunbeam.Tiffin-Delivery-And-Managment";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6E904AD12C6B4478005E7BB5 /* Build configuration list for PBXProject "Tiffin Delivery And Managment" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E904AEB2C6B4479005E7BB5 /* Debug */,
+				6E904AEC2C6B4479005E7BB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6E904AED2C6B4479005E7BB5 /* Build configuration list for PBXNativeTarget "Tiffin Delivery And Managment" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6E904AEE2C6B4479005E7BB5 /* Debug */,
+				6E904AEF2C6B4479005E7BB5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		6E904AE22C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				6E904AE32C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodel */,
+			);
+			currentVersion = 6E904AE32C6B4478005E7BB5 /* Tiffin_Delivery_And_Managment.xcdatamodel */;
+			path = Tiffin_Delivery_And_Managment.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 6E904ACE2C6B4478005E7BB5 /* Project object */;
+}
